@@ -1,8 +1,11 @@
 "use client"
+import { Button } from "@demat/ui/button";
+
 const Home = () => {
   return (
-    <div className="p-8" style={{ padding: '2rem' }}>
+    <div className="p-4 ">
       <h1>Welcome to the Landing Page</h1>
+      <Button appName="Demo App">Click Me</Button>
     </div>
   );
 };

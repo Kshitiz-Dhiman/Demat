@@ -5,16 +5,18 @@
     "plugins": [
       {
         "name": "next"
-      },
-    ]
+      }
+    ],
+    "jsx": "preserve"
   },
   "include": [
     "**/*.ts",
     "**/*.tsx",
     "next-env.d.ts",
     "next.config.mjs",
-    ".next/types/**/*.ts"
-, "app/about/page.mdx"  ],
+    ".next/types/**/*.ts",
+    "app/about/page.mdx"
+  ],
   "exclude": [
     "node_modules"
   ]
