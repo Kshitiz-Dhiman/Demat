@@ -1,0 +1,38 @@
+"use client";
+
+import { ReactNode } from "react";
+import "../styles/global.css"
+
+interface ButtonProps {
+  children: ReactNode;
+  className?: string;
+  appName: string;
+  variant?: "contained" | "outlined" | "text";
+  disabled?: boolean;
+}
+
+export const Button = ({ 
+  children, 
+  className = "", 
+  appName, 
+  variant = "contained",
+  disabled = false 
+}: ButtonProps) => {
+  const baseClasses = "px-4 py-2 rounded font-medium text-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
+  
+  const variantClasses = {
+    contained: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 shadow-md hover:shadow-lg",
+    outlined: "border-2 border-blue-600 text-blue-600 hover:bg-blue-50 focus:ring-blue-500",
+    text: "text-blue-600 hover:bg-blue-50 focus:ring-blue-500"
+  };
+
+  return (
+    <button
+      className={`${baseClasses} ${variantClasses[variant]} ${className}`}
+      onClick={() => alert(`Hello from your ${appName} app!`)}
+      disabled={disabled}
+    >
+      {children}
+    </button>
+  );
+};

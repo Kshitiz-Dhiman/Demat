@@ -1,0 +1,23 @@
+{
+  "extends": "@demat/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "jsx": "preserve"
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "next-env.d.ts",
+    "next.config.mjs",
+    ".next/types/**/*.ts",
+    "app/about/page.mdx"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
